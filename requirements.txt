@@ -4,12 +4,14 @@ python-telegram-bot>=20.0
 requests>=2.28.0
 # Environment variables
 python-dotenv>=0.21.0
-# Async support
-asyncio-contextmanager>=1.0.0
-# Database (optional)
-# sqlalchemy>=2.0.0
+# OpenAI API
+openai>=1.0.0
+# Database ORM
+sqlalchemy>=2.0.0
+# SQLite (included with Python)
 # Testing
 pytest>=6.0.0
+pytest-asyncio>=0.21.0
 # Code quality
 black>=21.0
 flake8>=3.9.0

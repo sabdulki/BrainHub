@@ -15,7 +15,11 @@ class BrainHub:
         """Initialize the application."""
         setup_logging()
         Config.validate()
-        self.telegram_service = TelegramService(Config.TELEGRAM_BOT_TOKEN)
+        self.telegram_service = TelegramService(
+            Config.TELEGRAM_BOT_TOKEN,
+            Config.OPENAI_API_KEY,
+            Config.DATABASE_PATH,
+        )
 
     def run(self) -> None:
         """Run the application."""
@@ -34,6 +38,7 @@ def main() -> None:
     """Entry point for the application."""
     app = BrainHub()
     app.run()
+
 
 
 if __name__ == "__main__":
